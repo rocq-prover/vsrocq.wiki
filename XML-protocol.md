@@ -1,0 +1,35 @@
+## Commands ##
+- [[Add|Command: Add]]
+- [[EditAt|Command: EditAt]]
+- [[Init|Command: Init]]
+- [[Goal|Command: Goal]]
+- [[Status|Command: Status]]
+- [[Query|Command: Query]]
+- [[Evars|Command: Evars]]
+- [[Hints|Command: Hints]]
+- [[Search|Command: Search]]
+- [[GetOptions|Command: GetOptions]]
+- [[SetOptions|Command: SetOptions]]
+- [[MkCases|Command: MkCases]]
+- [[StopWorker|Command: StopWorker]]
+- [[PrintAst|Command: PrintAst]]
+- [[Annotate|Command: Annotate]]
+
+## Feedback messages ##
++ [[Added Axiom]]
++ [[Processing]]
++ [[Processed]]
++ [[Incomplete]]
++ [[Complete]]
++ [[GlobRef]]
++ [[Error]]
++ [[InProgress]]
++ [[WorkerStatus]]
++ [[File Dependencies]]
++ [[File Loaded]]
++ [[Message]]
++ [[Custom]]
++ [[LtacProf]]
+
+
+
