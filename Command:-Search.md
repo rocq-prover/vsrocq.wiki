@@ -1,5 +1,5 @@
-## Search(list (constraintTypeN: string, constraintValueN: string, positiveConstraintN: boolean)])
-Searches for objects that satisfy a list of constraints. If `${positiveConstraint}` is `false`, then the constraint is inverted. 
+## Search(list {constraintTypeN: string, constraintValueN: string, positiveConstraintN: boolean})
+Searches for objects that satisfy a list of constraints. If `positiveConstraint` is `false`, then the constraint is inverted. 
 ```html
 <call val="Search">
   <list>
@@ -39,8 +39,8 @@ Searches for objects that satisfy a list of constraints. If `${positiveConstrain
 </value>
 ```
 ### Types of constraints:
-* Name pattern: `${constraintType} = "name_pattern"`; `${constraintValue}` is a regular expression string.
-* Type pattern: `${constraintType} = "type_pattern"`; `${constraintValue}` is a pattern (???: an open gallina term) string.
-* SubType pattern: `${constraintType} = "subtype_pattern"`; `${constraintValue}` is a pattern (???: an open gallina term) string.
-* In module: `${constraintType} = "in_module"`; `${constraintValue}` is a list of strings specifying the module/directory structure.
-* Include blacklist: `${constraintType} = "include_blacklist"`; `${constraintValue}` *is ommitted*.
+* Name pattern: `constraintType = "name_pattern"`; `constraintValue` is a regular expression string.
+* Type pattern: `constraintType = "type_pattern"`; `constraintValue` is a pattern (???: an open gallina term) string.
+* SubType pattern: `constraintType = "subtype_pattern"`; `constraintValue` is a pattern (???: an open gallina term) string.
+* In module: `constraintType = "in_module"`; `constraintValue` is a list of strings specifying the module/directory structure.
+* Include blacklist: `constraintType = "include_blacklist"`; `constraintValue` *is ommitted*.
