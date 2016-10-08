@@ -1,3 +1,4 @@
+Indicates the status of an asynchronous worker (used to check proofs).
 ```html
 <feedback object="state" route="0">
   <state_id val="${stateId}"/>
