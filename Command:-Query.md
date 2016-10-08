@@ -9,7 +9,6 @@ In practice, `stateId` is 0, but the effect is to perform the query on the curre
 </call>
 ```
 ### Returns
-*
 ```html
 <value val="good">
   <string>${message}</string>
