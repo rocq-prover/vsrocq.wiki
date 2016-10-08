@@ -1,10 +1,16 @@
-## Annotate(annotation: string)
+## Annotate(plainText: string)
+Parses `plainText` and returns structured parsing annotations (`annotations`), using character offsets to refer back to `plainText`.
 ```html
-<call val="Annotate"><string>${annotation}</string></call>
+<call val="Annotate"><string>${plainText}</string></call>
 ```
 ### Returns
-take `<call val="Annotate"><string>Theorem plus_0_r : forall n : nat, n + 0 = n.</string></call>` as an example.
+```html
+<value val="good">${annotations}</value>
+```
 
+## Example
+Given `<call val="Annotate"><string>Theorem plus_0_r : forall n : nat, n + 0 = n.</string></call>`.
+Returns:
 ```html
 <value val="good">
   <pp startpos="0" endpos="45">
