@@ -3,7 +3,6 @@
 <call val="Evars"><unit/></call>
 ```
 ### Returns
-*
 ```html
 <value val="good">
   <option val="some">
