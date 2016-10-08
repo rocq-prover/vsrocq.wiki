@@ -2,7 +2,7 @@ This documentation aims to provide a "hands on" description of the XML protocol 
 A somewhat out-of-date description of the async state machine is [documented here](https://github.com/ejgallego/jscoq/blob/master/etc/notes/coq-notes.md). Typings for the protocol can be [found here](https://github.com/coq/coq/blob/trunk/ide/interface.mli#L222).
 
 ## [[The state machine|STM]]
-## Commands ##
+## Commands
 - [[Add|Command: Add]]
 - [[EditAt|Command: EditAt]]
 - [[Init|Command: Init]]
@@ -19,7 +19,7 @@ A somewhat out-of-date description of the async state machine is [documented her
 - [[PrintAst|Command: PrintAst]]
 - [[Annotate|Command: Annotate]]
 
-## Feedback messages ##
+## Feedback messages
 + [[Added Axiom|Feedback: Added Axiom]]
 + [[Processing|Feedback: Processing]]
 + [[Processed|Feedback: Processed]]
