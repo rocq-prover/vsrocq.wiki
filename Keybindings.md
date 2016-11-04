@@ -35,7 +35,7 @@ You can modify vscode keybindings by pressing `F1` and typing "Preferences: Open
 ```
 
 ## <a name="ProofGeneral">Proof General</a>
-You can manually add your own keybindings for the rest of emacs support, or download an extension that provides some keybindings for you: [vscode-emacs](https://marketplace.visualstudio.com/items?itemName=hiro-sun.vscode-emacs) or [emacs](https://marketplace.visualstudio.com/items?itemName=nisheetjain.emacs). However, not all bindings may be available to assign; more than two chord keys (e.g. `ctrl+c ctrl+a ctrl+b`) are not currently supported by vscode ([#6966](https://github.com/Microsoft/vscode/issues/6966)).
+You can manually add your own keybindings for the rest of emacs support, or download an extension that provides some keybindings for you: e.g. [vscode-emacs](https://marketplace.visualstudio.com/items?itemName=hiro-sun.vscode-emacs) or [emacs](https://marketplace.visualstudio.com/items?itemName=nisheetjain.emacs). However, not all bindings may be available to assign; more than two chord keys (e.g. `ctrl+c ctrl+a ctrl+b`) are not currently supported by vscode ([#6966](https://github.com/Microsoft/vscode/issues/6966)).
 
 ```json
 { "key": "ctrl+c ctrl+n", "command": "extension.coq.stepForward", "when": "editorTextFocus && editorLangId == 'coq'"},
