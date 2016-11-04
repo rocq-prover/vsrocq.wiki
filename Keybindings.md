@@ -1,4 +1,4 @@
-You can modify vscode keybindings by pressing `F1` and typing "Preferences: Open Keyboard Shortcuts".
+You can modify vscode keybindings by pressing `F1` and typing "Preferences: Open Keyboard Shortcuts". You may have to reload your workspace for the changes to take effect.
 
 * [CoqIDE](#CoqIDE)
 * [Proof General](#ProofGeneral)
