@@ -1,4 +1,4 @@
-## Status(force: integer)
+## Status(force: bool)
 CoqIDE typically sets `force` to `false`. 
 ```html
 <call val="Status"><bool val="${force}"/></call>
