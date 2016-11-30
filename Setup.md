@@ -1,11 +1,12 @@
 ## Instructions
 1. install [Coq 8.5](https://coq.inria.fr/download)
 2. install [vscode](https://code.visualstudio.com/)
-3. run `code my/project/root` (or `code .` from the root folder of your project)
+3. run `code`
 4. install this extension: press `F1` to open the command palette, start typing "Extensions: Install Extension", press `enter`, and search for `vscoq`
 5. select "enable" on the extension, or else manually reload or restart vscode
 
 ## Basic usage
+* if you use _CoqProject - start vscode via `code my/project/root` (or `code .` from the root folder of your project), or else select File|Open Folder... from vscode's menu.
 * step forward: `ctrl+alt+down` 
 * step backward: `ctrl+alt+up` 
 * interpret to point: `ctrl+alt+right` 
