@@ -6,4 +6,5 @@ Welcome to the vscoq wiki!
 * [[Keybindings|Keybindings]]
 
 ### Technical documentaion
+* [[Building|Build]]
 * [[Coqtop XML protocol|XML protocol]]
