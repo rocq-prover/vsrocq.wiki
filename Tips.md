@@ -1,5 +1,6 @@
 ## Tips
 * Use the [prettify-symbols-mode](https://marketplace.visualstudio.com/items?itemName=siegebell.prettify-symbols-mode) extension to support fancy notation.
+* Or see [[Latex Snippets]] for a convenient way to insert Unicode characters.
 * To hide *.{vo, v.d, glob, aux} files from vscode's sidebar, open your user or workspace settings and add:
 ```json
 "files.exclude": {
