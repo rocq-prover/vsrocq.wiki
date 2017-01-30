@@ -18,6 +18,6 @@
 
 ## Settings
 (Press `F1` and start typing "settings" to open either workspace/project or user settings.)
-* `"coqtop.coqPath": ""` -- specify the path to coqtop (e.g. "path/to/coq/bin/")
-* `"coqtop.args": ""` -- a string specifying additional command line arguments for coqtop
+* `"coqtop.binPath": ""` -- specify the path to coqtop (e.g. "path/to/coq/bin/")
+* `"coqtop.args": []` -- an array of strings specifying additional command line arguments for coqtop
 * `"coqtop.loadCoqProject": true` -- set to `false` to ignore <span>_CoqProject</span>
