@@ -5,7 +5,9 @@
 
 It may also be useful to have the following if running scripts manually:
 * Typescript (`npm install typescript -g`)
-* VS Code extension tool (`npm install -g vsce`)
+* VS Code extension tool (`npm install -g vsce`, though this should be installed by `make deps`)
+
+To debug a specific component (`server`, `client` or `html_views`), `cd` into its folder and run `npm run compile`. This will allow you to see specific TypeScript errors that may be causing problems.
 
 ### Build
 1. *first time:* `make deps`
