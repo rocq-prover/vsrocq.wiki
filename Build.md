@@ -2,7 +2,9 @@
 * VS Code 1.7.0 or higher
 * NodeJS 6 or higher
     * you might want to update `npm` via `npm install npm@latest -g`
+It may also be useful to have the following if running scripts manually:
 * Typescript (`npm install typescript -g`)
+* VS Code extension tool (`npm install -g vsce`)
 
 ### Build
 1. *first time:* `make deps`
