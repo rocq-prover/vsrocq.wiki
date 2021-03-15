@@ -9,4 +9,4 @@ Fabian and Maxime have the rights/token for this
 # On Open VSX:
 Fabian has the rights/token for this
 - Install `ovsx` via npm
-- `npx ovsx publish -p <token>` (doing after 'Visual Studio Marketplace' incremented the version)
+- `npx ovsx publish <file> -p <token>` (doing after 'Visual Studio Marketplace' incremented the version and build the extension)
