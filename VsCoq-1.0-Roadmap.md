@@ -8,3 +8,4 @@ We are currently working on simplifying this architecture, with a language serve
 
 - Create a new, minimal VsCoq extension supporting the corresponding features
 
+Once these three main steps are completed, the following ones are listed in the project https://github.com/coq-community/vscoq/projects/1
