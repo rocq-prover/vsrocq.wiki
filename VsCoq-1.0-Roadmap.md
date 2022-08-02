@@ -6,6 +6,6 @@ We are currently working on simplifying this architecture, with a language serve
 
 - Design and implement a minimal language server which maintains a representation of a Coq document and speaks LSP. See https://github.com/gares/vscoq/tree/document-manager (Maxime & Enrico, end of October 2022)
 
-- Create a new, minimal VsCoq extension supporting the corresponding features and a testing infrastructure (Inria Sophia-Antipolis SED, December 2022)
+- Create a new, minimal VsCoq extension supporting the corresponding features and a testing infrastructure (Research Engineers, December 2022)
 
-Once these three main steps are completed, the following ones are listed in the project https://github.com/coq-community/vscoq/projects/1
+Once these three main steps are completed, the following ones are listed in the project https://github.com/coq-community/vscoq/projects/1 (Enrico, Maxime and research engineers). At this point, we will welcome external contributions.
