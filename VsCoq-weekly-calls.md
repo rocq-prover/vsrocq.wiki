@@ -30,4 +30,4 @@ We will make all the dev go through PRs and issues tracked in the roadmap (inclu
 
 ### Debugging of vscoqtop
 
-Debug flags should be documented.
+`vscoqtop` debug flags should be documented.
