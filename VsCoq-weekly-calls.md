@@ -12,6 +12,8 @@ We use the RENATER rendez-vous service, which you can join using your browser: h
 
 We will move the VsCoq 2 development activity to a branch named `main` which will be the default, and the VsCoq 1 dev to a `vscoq1` branch (or with a better name if we find one :) ).
 
+The README should more clearly mention that the plan is to ship a first production-ready version at the time Coq 8.18 is released.
+
 ### VsCoq 1 status & PRs
 
 The VsCoq 1 PRs will be prefixed by [VsCoq1] in their title so that they can quickly be spotted by VsCoq 1 maintainers (including in notifications).
