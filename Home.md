@@ -2,7 +2,7 @@ Welcome to the vscoq wiki!
 
 ## VsCoq weekly call
 
-VsCoq developers meet in a [[VsCoq-weekly-calls|VsCoq-weekly-calls]].
+VsCoq developers meet in a [[weekly call|VsCoq-weekly-calls]].
 
 ### Documentation
 * [[Setup|Setup]]
