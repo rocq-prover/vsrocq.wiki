@@ -4,10 +4,30 @@ VsCoq developers meet in a weekly call on Tuesdays, at 10:00 Paris time.
 
 We use the RENATER rendez-vous service, which you can join using your browser: https://rendez-vous.renater.fr/vscoq-weekly
 
-## Topics for the next call (Feb 14, 2023)
+## Topics for the next call (Feb 21, 2023)
 
-- VsCoq 2 status & switching the main branch to VsCoq 2
-- VsCoq 1 status & PRs
-- How does quick-fix works?
-- Pull Request process
-- Debugging of vscoqtop
+## Notes from the last call (Feb 14, 2023)
+
+### VsCoq 2 status & switching the main branch to VsCoq 2
+
+We will move the VsCoq 2 development activity to a branch named `main` which will be the default, and the VsCoq 1 dev to a `vscoq1` branch (or with a better name if we find one :) ).
+
+### VsCoq 1 status & PRs
+
+The VsCoq 1 PRs will be prefixed by [VsCoq1] in their title so that they can quickly be spotted by VsCoq 1 maintainers (including in notifications).
+
+### Work on autocompletion
+
+Small demo from ITU. Completion works, with no particular filtering or ranking yet. The whole list of objets is currently fetched from Coq. Suggestion to split off the `hover` feature (as it is being implemented in https://github.com/coq-community/vscoq/issues/343) and to prepare a first prototype of auto completion that can be integrated (as long as it is not triggered too eagerly while typing).
+
+### How does quick-fix works?
+
+Nobody has looked at it yet, so item postponed for next week.
+
+### Pull Request process
+
+We will make all the dev go through PRs and issues tracked in the roadmap (including intermediate steps of the ongoing work on autocompletion).
+
+### Debugging of vscoqtop
+
+Debug flags should be documented.
