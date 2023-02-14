@@ -18,8 +18,9 @@ VsCoq developers meet in a [[weekly call|VsCoq-weekly-calls]].
 |                     | Coqide |    PG   | VsCoq 1 |  VsCoq2 |
 | --------------------| -------|---------|---------|---------|
 | Syntax Highlighting |   X    |    X    |    X    |    X    |
-| Search Panel        |   X    |    X    |         |         |
+| Search Panel        |   X    |         |         |    X    |
 | Compile Before Req  |        |    X    |         |         |
 | jump to definition  |        |    X    |         |         |
 | Hover on identifier |        |         |    X    |    X    |
 | Automatic format    |        |    X    |         |         |
+| Shrink Proof Block  |        |         |         |         |
