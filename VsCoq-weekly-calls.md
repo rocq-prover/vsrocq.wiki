@@ -9,3 +9,5 @@ We use the RENATER rendez-vous service, which you can join using your browser: h
 - VsCoq 2 status & switching the main branch to VsCoq 2
 - VsCoq 1 status & PRs
 - How does quick-fix works?
+- Pull Request process
+- Debugging of vscoqtop
