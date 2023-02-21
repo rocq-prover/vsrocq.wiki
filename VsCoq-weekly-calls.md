@@ -6,6 +6,10 @@ We use the RENATER rendez-vous service, which you can join using your browser: h
 
 ## Topics for the next call (Feb 21, 2023)
 
+### Walkthrough of Coq
+
+Enrico goes through [these slides](https://raw.githubusercontent.com/wiki/coq/coq/files/cs1/intro-talk.pdf) talking about the mechanisms in Coq.
+
 ## Notes from the last call (Feb 14, 2023)
 
 ### VsCoq 2 status & switching the main branch to VsCoq 2
