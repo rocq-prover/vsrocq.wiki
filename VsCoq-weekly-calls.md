@@ -4,13 +4,15 @@ VsCoq developers meet in a weekly call on Tuesdays, at 10:00 Paris time.
 
 We use the RENATER rendez-vous service, which you can join using your browser: https://rendez-vous.renater.fr/vscoq-weekly
 
-## Topics for the next call (Feb 21, 2023)
+## Topics for the next call (Feb 28, 2023)
+
+## Notes from weekly call for Feb 21, 2023
 
 ### Walkthrough of Coq
 
-Enrico goes through [these slides](https://raw.githubusercontent.com/wiki/coq/coq/files/cs1/intro-talk.pdf) talking about the mechanisms in Coq.
+Enrico went through [these slides](https://raw.githubusercontent.com/wiki/coq/coq/files/cs1/intro-talk.pdf) talking about the mechanisms in Coq.
 
-## Notes from the last call (Feb 14, 2023)
+## Notes from weekly call for Feb 14, 2023
 
 ### VsCoq 2 status & switching the main branch to VsCoq 2
 
