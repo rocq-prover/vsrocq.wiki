@@ -6,6 +6,8 @@ We use the RENATER rendez-vous service, which you can join using your browser: h
 
 ## Topics for the next call (Feb 28, 2023)
 
+### Quick status report of the main areas of work (moving to Coq master, completion, etc).
+
 ## Notes from weekly call for Feb 21, 2023
 
 ### Walkthrough of Coq
