@@ -4,7 +4,22 @@ VsCoq developers meet in a weekly call on Tuesdays, at 10:00 Paris time.
 
 We use the RENATER rendez-vous service, which you can join using your browser: https://rendez-vous.renater.fr/vscoq-weekly
 
-## Topics for the next call (Feb 28, 2023)
+## Topics for the next call (Mar 14, 2023)
+
+## Notes from weekly call for Mar 7, 2023
+
+Summary of activity:
+- Experiment developing a tool to measure how good completion is, not easy to make Python & language server communicate
+- Manual / continuous checking mode
+- More queries in the panel (Locate, Print)
+- Client / server version
+- Detection of Coq binaries: Coq PR opened, some fixes still needed
+- Integration of the parsing / execution separation in Coq almost done, some work remains for `Load`
+- Starting refactoring the protocol encoding using ADTs in the language server
+
+For ranking completions, computation of intersection of types can be refined to distinguish premises and conclusion of lemmas. Suggestion to use the `EConstr.decompose_prod_n_decls` API.
+
+## Notes from weekly call for Feb 28, 2023
 
 ### Quick status report of the main areas of work (moving to Coq master, completion, etc).
 
