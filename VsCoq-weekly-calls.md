@@ -4,7 +4,9 @@ VsCoq developers meet in a weekly call on Tuesdays, at 10:00 Paris time.
 
 We use the RENATER rendez-vous service, which you can join using your browser: https://rendez-vous.renater.fr/vscoq-weekly
 
-## Topics for the next call (Mar 21, 2023)
+## Topics for the next call (Mar 28, 2023)
+
+## Notes from weekly call for Mar 21, 2023
 
 - unit tests (Enrico)
 
