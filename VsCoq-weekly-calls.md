@@ -4,7 +4,16 @@ VsCoq developers meet in a weekly call on Tuesdays, at 10:00 Paris time.
 
 We use the RENATER rendez-vous service, which you can join using your browser: https://rendez-vous.renater.fr/vscoq-weekly
 
-## Topics for the next call (Apr 4, 2023)
+## Topics for the next call (Apr 11, 2023)
+
+## Notes from weekly call for Apr 4, 2023
+
+- The experiments on completion are converging
+- Some VsCoq performance issues were encountered on large files that need to be fixed
+- One of them is the sending of highlights. Try to see if the highlights state can be represented in a more compact way.
+- The Coq patch on parsing / exec separation is converging
+- We should monitor the Coq 8.18 release, to align the VsCoq ones
+- Mentioned the UI meeting on April 12th. It would be nice to add a completion demo to the ones for more basic features.
 
 ## Notes from weekly call for Mar 21, 2023
 
