@@ -6,6 +6,8 @@ We use the RENATER rendez-vous service, which you can join using your browser: h
 
 ## Topics for the next call (Apr 11, 2023)
 
+- The parsing / execution Coq PR has been merged
+
 ## Notes from weekly call for Apr 4, 2023
 
 - The experiments on completion are converging
