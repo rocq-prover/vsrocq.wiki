@@ -1,4 +1,3 @@
-# The VsCoq/VsRocq roadmap 2024/2025
 
 Its the start of the academic year and we thought we would kick it off with writing a roadmap for VsCoq.
 
