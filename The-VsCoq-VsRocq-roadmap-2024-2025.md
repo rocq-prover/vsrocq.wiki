@@ -161,3 +161,17 @@ flowchart LR;
 
 
 It is my argument that we should push for separating the globalisation from the interp (type checking phase. This would allow to record a lot of meta-data which will allow us to do many elegant things with no hacks, e.g. hovering for info (even types), jump-to-def, renaming of a symbol... all this without executing the document.
+
+With current Coq semantics this cannot be done in a sound way, but maybe could be approximated with the results updated to the sound info after executing.
+(example problem:
+~~~coq
+Definition X := hard to type term.
+
+Module M. Inductive foo : Prop := Foo. End M.
+Module N. Inductive foo : Prop := Foo (_:X). End M.
+Import M. Import N.
+
+Check foo_rect.
+(* N.foo_rect if X : Prop or SProp, otherwise M.foo_rect *)
+~~~
+in general any command which generates definitions based on a term cannot be predicted without execution)
