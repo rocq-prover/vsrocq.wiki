@@ -75,19 +75,19 @@ These are used to qualify changes that will impact the user but not in a direct 
 ### Editor features
 - [ ] Having a formatter ([248](https://github.com/coq-community/vscoq/issues/248), [247](https://github.com/coq-community/vscoq/issues/247)) :star:
 - [ ] Handling syntaxic coloring in the server ([578](https://github.com/coq-community/vscoq/issues/578))
-- [ ] Preliminary build watch feature: notify when a dependecy has changed and offer him to reload ([768](https://github.com/coq-community/vscoq/issues/768)) :star:
+- [ ] Preliminary build watch feature: notify when a dependency has changed and offer him to reload ([768](https://github.com/coq-community/vscoq/issues/768)) :star:
 - [ ] Proper watch system with dynamic registration of errors in workspace (follows from above) :rooster: 
 - [ ] Compile before require ([252](https://github.com/coq-community/vscoq/issues/252))
 - [ ] Proof of concept for doc strings on hover :star:
 - [ ] Proper doc string system :rooster: 
 - [ ] Better outline / Folding ranges ([799](https://github.com/coq-community/vscoq/issues/799), [137](https://github.com/coq-community/vscoq/issues/137)) :star:
-- [ ] Jump to definition ([214](https://github.com/coq-community/vscoq/issues/214)) :star:
+- [X] Jump to definition ([214](https://github.com/coq-community/vscoq/issues/214)) :star:
 - [ ] Coq interruption ([373](https://github.com/coq-community/vscoq/issues/373)) :star:
 - [ ] Better visualisation for continuous mode
 - [ ] Add timing information to decorations ([231](https://github.com/coq-community/vscoq/issues/231))
 - [ ] Auto-completion ([571](https://github.com/coq-community/vscoq/issues/571), [792](https://github.com/coq-community/vscoq/issues/792)) :running:
 - [ ] Support for multi-root workspace ([683](https://github.com/coq-community/vscoq/issues/683))
-- [ ] Better _CoqProject parsing ([316](https://github.com/coq-community/vscoq/issues/316)) :star:
+- [X] Better _CoqProject parsing ([316](https://github.com/coq-community/vscoq/issues/316)) :star:
 
 
 ### Goal view / Queries
