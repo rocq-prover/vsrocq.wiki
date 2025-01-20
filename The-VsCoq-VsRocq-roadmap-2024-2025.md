@@ -93,7 +93,7 @@ These are used to qualify changes that will impact the user but not in a direct 
 ### Goal view / Queries
 
 #### An interactive goal view
-- [ ] Proof of concept for hover in the goal view: the user should get an ```About``` on the term he is hovering on :star:
+- [ ] Proof of concept for hover in the goal view: the user should get an ```About``` on the term he is hovering on (([992](https://github.com/coq-community/vscoq/issues/992)) :star:
 - [ ] Query shortcuts from symbols in the goal view ([283](https://github.com/coq-community/vscoq/issues/283))
 - [ ] Make the query panel a part of the goal view :star:
 *This will allow a number of improvements: make it clear in what state you are performing a query, easy access to results and space gain, lay the groundwork for more interactivity (apply a theorem on click)*
@@ -106,7 +106,7 @@ Issues linked to improving queries that will likely be solved by this: ([659](ht
 
 ### Onboarding
 - [ ] Easy access to the documentation: a command that triggers a search in the documentation and displays it in a new buffer :star:
-- [ ] User manual for vscoq :star:
+- [ ] User manual for vscoq (([991](https://github.com/coq-community/vscoq/issues/991)) :star:
 - [ ] Bundle vscoq in the coq-platform ([472](https://github.com/coq-community/vscoq/issues/472)) :star:
 - [ ] Get a one click install (after installing the extension) (Dependant on the previous goal) :star:
 
