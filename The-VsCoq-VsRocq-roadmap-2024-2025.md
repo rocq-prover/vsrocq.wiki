@@ -105,10 +105,10 @@ Issues linked to improving queries that will likely be solved by this: ([659](ht
 - [ ] Fold goals with an ellipsis depending on window size ([872](https://github.com/coq-community/vscoq/issues/872)) :runner: 
 
 ### Onboarding
-- [ ] Easy access to the documentation: a command that triggers a search in the documentation and displays it in a new buffer :star:
+- [ ] Easy access to the documentation: a command that triggers a search in the documentation and displays it in a new buffer (([993](https://github.com/coq-community/vscoq/issues/993)) :star:
 - [ ] User manual for vscoq (([991](https://github.com/coq-community/vscoq/issues/991)) :star:
 - [ ] Bundle vscoq in the coq-platform ([472](https://github.com/coq-community/vscoq/issues/472)) :star:
-- [ ] Get a one click install (after installing the extension) (Dependant on the previous goal) :star:
+- [ ] Get a one click install (after installing the extension) (([994](https://github.com/coq-community/vscoq/issues/994)) (Dependant on the previous goal) :star:
 
 
 ### Opaque changes
