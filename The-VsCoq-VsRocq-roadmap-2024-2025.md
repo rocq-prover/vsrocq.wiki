@@ -78,12 +78,12 @@ These are used to qualify changes that will impact the user but not in a direct 
 - [ ] Preliminary build watch feature: notify when a dependency has changed and offer him to reload ([768](https://github.com/coq-community/vscoq/issues/768)) :star:
 - [ ] Proper watch system with dynamic registration of errors in workspace (follows from above) :rooster: 
 - [ ] Compile before require ([252](https://github.com/coq-community/vscoq/issues/252))
-- [ ] Proof of concept for doc strings on hover :star:
+- [ ] Proof of concept for doc strings on hover([990](https://github.com/coq-community/vscoq/issues/990)):star: 
 - [ ] Proper doc string system :rooster: 
 - [ ] Better outline / Folding ranges ([799](https://github.com/coq-community/vscoq/issues/799), [137](https://github.com/coq-community/vscoq/issues/137)) :star:
 - [X] Jump to definition ([214](https://github.com/coq-community/vscoq/issues/214)) :star:
 - [ ] Coq interruption ([373](https://github.com/coq-community/vscoq/issues/373)) :star:
-- [ ] Better visualisation for continuous mode
+- [ ] Better visualisation for continuous mode ([743](https://github.com/coq-community/vscoq/issues/743))
 - [ ] Add timing information to decorations ([231](https://github.com/coq-community/vscoq/issues/231))
 - [ ] Auto-completion ([571](https://github.com/coq-community/vscoq/issues/571), [792](https://github.com/coq-community/vscoq/issues/792)) :running:
 - [ ] Support for multi-root workspace ([683](https://github.com/coq-community/vscoq/issues/683))
@@ -107,7 +107,7 @@ Issues linked to improving queries that will likely be solved by this: ([659](ht
 ### Onboarding
 - [ ] Easy access to the documentation: a command that triggers a search in the documentation and displays it in a new buffer :star:
 - [ ] User manual for vscoq :star:
-- [ ] Bundle vscoq in the coq-platform :star:
+- [ ] Bundle vscoq in the coq-platform ([472](https://github.com/coq-community/vscoq/issues/472)) :star:
 - [ ] Get a one click install (after installing the extension) (Dependant on the previous goal) :star:
 
 
